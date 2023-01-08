@@ -1,5 +1,5 @@
 # Diagram Use Case
-![image](https://user-images.githubusercontent.com/34930290/211199984-af71c149-dd98-471e-a6ad-90ea28958389.png)
+![image](https://user-images.githubusercontent.com/34930290/211203674-042f9fcd-3e0f-4ded-b917-152eda24e606.png)
 
 # Diagram Activity
 ## Sign In
@@ -16,5 +16,5 @@
 
 # Diagram Class
 ## Buku Penjualan
-![image](https://user-images.githubusercontent.com/34930290/211200078-f2d96c9a-fdca-4ef9-919f-bf08dc64ad2e.png)
+![image](https://user-images.githubusercontent.com/34930290/211203931-219d5d5c-cdf4-4bf3-a881-8efc158cb226.png)
 
