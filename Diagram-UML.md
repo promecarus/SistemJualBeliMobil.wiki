@@ -1,11 +1,10 @@
 # Diagram Use Case
-![Diagram UML Sistem Jual Beli Mobil-Use case diagram](https://user-images.githubusercontent.com/34930290/211199710-fbf03665-0c80-4c53-b8de-c033885bd3df.png)
+![image](https://user-images.githubusercontent.com/34930290/211199984-af71c149-dd98-471e-a6ad-90ea28958389.png)
 
 # Diagram Activity
 ## Sign In
 
 ## Sign Up
-
 
 ## Sign Out
 
@@ -16,4 +15,6 @@
 ## Hapus Jenis Mobil
 
 # Diagram Class
+## Buku Penjualan
+![image](https://user-images.githubusercontent.com/34930290/211200078-f2d96c9a-fdca-4ef9-919f-bf08dc64ad2e.png)
 
