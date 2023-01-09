@@ -40,7 +40,8 @@
 
 # Table
 
-- Users
+<div align="center">
+<h2>Users</h2>
 
 Field               | Type          | Null  | Key   | Default   | Extra
 --                  | --            | --    | --    | --        | --
@@ -48,15 +49,20 @@ id_user             | int(11)       | NO    | PRI   | [NULL]    | auto_increment
 username            | varchar(30)   | YES   | UNI   | [NULL]
 email               | varchar(100)  | YES   | UNI   | [NULL]
 password            | varchar(50)   | YES   |       | [NULL]
+</div>
 
-- Jenis Mobil
+
+<div align="center">
+<h2>Jenis Mobil</h2>
 
 Field               | Type          | Null  | Key   | Default   | Extra
 --                  | --            | --    | --    | --        | --
 id_jenis            | int(11)       | NO    | PRI   | [NULL]    | auto_increment
 jenis               | varchar(100)  | YES   | UNI   | [NULL]
+</div>
 
-- Mobil
+<div align="center">
+<h2>Mobil</h2>
 
 Field               | Type          | Null  | Key   | Default   | Extra
 --                  | --            | --    | --    | --        | --
@@ -69,8 +75,10 @@ harga               | int(12)       | YES   |       | [NULL]
 garansi             | int(5)        | YES   |       | [NULL]
 status_terjual      | tinyint(1)    | YES   |       | 0
 harga_default       | int(12)       | YES   |       | [NULL]
+</div>
 
-- Pembeli
+<div align="center">
+<h2>Pembeli</h2>
 
 Field               | Type          | Null  | Key   | Default   | Extra
 --                  | --            | --    | --    | --        | --
@@ -78,8 +86,10 @@ id_pembeli          | int(11)       | NO    | PRI   | [NULL]    | auto_increment
 nik                 | varchar(16)   | YES   | UNI   | [NULL]
 nama                | varchar(100)  | YES   |       | [NULL]
 alamat              | varchar(100)  | YES   |       | [NULL]
+</div>
 
-- Buku Penjualan
+<div align="center">
+<h2>Buku Penjualan</h2>
 
 Field               | Type          | Null  | Key   | Default   | Extra
 --                  | --            | --    | --    | --        | --
@@ -88,3 +98,4 @@ id_mobil            | int(11)       | YES   | MUL   | [NULL]
 id_pembeli          | int(11)       | YES   | MUL   | [NULL]
 harga_terjual       | int(12)       | YES   |       | [NULL]
 tanggal_penjualan   | date          | YES   |       | [NULL]
+</div>
