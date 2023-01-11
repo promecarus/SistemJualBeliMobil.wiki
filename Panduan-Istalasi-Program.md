@@ -16,7 +16,7 @@
   <img width="500" src="https://user-images.githubusercontent.com/34930290/211850813-6cfff399-cc06-4e3a-be6a-0ece218216c2.png">
 </p>
 
-4. Namun jika Anda tetap mendapatkan pesan error tersebut, maka kemungkinan besar anda belum mengimport database yang diperlukan. Untuk melakukannya Anda dapat menjalankan [script sql](https://github.com/promecarus/SistemJualBeliMobil/blob/main/db_sistem_jual_beli_mobil.sql) di komputer Anda, atau melakukannya secara otomatis dengan menjalankan bat file yang berapa di dalam folder [import database](https://github.com/promecarus/SistemJualBeliMobil/releases/download/v1.0.1/import.zip).
+4. Namun jika Anda tetap mendapatkan pesan error tersebut, maka kemungkinan besar Anda belum mengimport database yang diperlukan. Untuk melakukannya Anda dapat menjalankan [script sql](https://github.com/promecarus/SistemJualBeliMobil/blob/main/db_sistem_jual_beli_mobil.sql) di komputer Anda, atau melakukannya secara otomatis dengan menjalankan bat file yang berapa di dalam folder [import database](https://github.com/promecarus/SistemJualBeliMobil/releases/download/v1.0.1/import.zip).
 <p align="center">
   <img width="750" src="https://user-images.githubusercontent.com/34930290/211850309-cd4c0a37-22fc-4621-af45-f12dc51366b2.png">
 </p>
