@@ -6,6 +6,7 @@
 
 [Dokumentasi penggunaan program](https://github.com/promecarus/SistemJualBeliMobil/wiki/Dokumentasi-Penggunaan-Program) adalah dokumen yang berisi petunjuk dan informasi tentang cara menggunakan suatu program atau aplikasi. Fungsi dokumentasi penggunaan program dalam proyek adalah untuk memberikan panduan kepada pengguna tentang cara menggunakan program tersebut secara efektif. Dokumentasi penggunaan program juga dapat digunakan sebagai referensi bagi pengguna apabila terjadi masalah atau pertanyaan selama menggunakan program. Selain itu, dokumentasi penggunaan program juga berguna bagi tim pengembang untuk memahami kebutuhan dan harapan pengguna terhadap program yang dibuat. Dengan demikian, tim pengembang dapat mengembangkan program sesuai dengan kebutuhan dan harapan pengguna, sehingga program tersebut lebih sesuai dengan kebutuhan dan mudah digunakan oleh pengguna.
 
-Dokumen: [Google Docs](https://docs.google.com/document/d/11l-5xG-YEpINhP6L6CmkKTrMVYfLGYdUz8ibrVWQFIg/edit?usp=sharing)
-
-Diagram: [draw.io](https://app.diagrams.net/#G1_b8UtflQOZeYSGv7AsJFNWRKLg4f7IWQ)
+Lampiran  | Link
+--        | --
+Dokumen   | [Google Docs](https://docs.google.com/document/d/11l-5xG-YEpINhP6L6CmkKTrMVYfLGYdUz8ibrVWQFIg/edit?usp=sharing)
+Diagram   | [draw.io](https://app.diagrams.net/#G1_b8UtflQOZeYSGv7AsJFNWRKLg4f7IWQ)
